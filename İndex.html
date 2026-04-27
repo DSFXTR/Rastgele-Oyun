@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benim Modern Sayfam</title>
+    <style>
+        /* CSS: Sayfanın Görünümü */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Merhaba Dünya! 👋</h1>
+        <p>Bu, HTML5 kullanılarak oluşturulmuş temiz bir başlangıç sayfasıdır.</p>
+        <button onclick="selamla()">Bana Tıkla!</button>
+        <p id="mesaj"></p>
+    </div>
+
+    <script>
+        // JavaScript: Sayfanın Davranışı
+        function selamla() {
+            const mesajElemani = document.getElementById('mesaj');
+            mesajElemani.textContent = "Harika! Kodun başarıyla çalışıyor. ✨";
+            mesajElemani.style.color = "#28a745";
+            mesajElemani.style.marginTop = "15px";
+        }
+    </script>
+
+</body>
+  </html>
+  
